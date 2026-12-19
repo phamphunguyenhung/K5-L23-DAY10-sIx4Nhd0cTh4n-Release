@@ -39,6 +39,74 @@
     {
       "type": "wrong_hash",
       "target": "img_0223"
+    },
+    {
+      "type": "category_swap",
+      "target": "img_0065"
+    },
+    {
+      "type": "category_swap",
+      "target": "img_0087"
+    },
+    {
+      "type": "class_swap",
+      "target": "img_0103"
+    },
+    {
+      "type": "class_swap",
+      "target": "img_0190"
+    },
+    {
+      "type": "category_swap",
+      "target": "img_0215"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0112"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0147"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0171"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0082"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0249"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0096"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0015"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0151"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0164"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0059"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0126"
+    },
+    {
+      "type": "instance_merge",
+      "target": "img_0228"
     }
   ]
 }

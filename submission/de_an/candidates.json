@@ -2,33 +2,21 @@
   "candidates": [
     {
       "type": "class_swap",
-      "target": "img_0019",
-      "score": 0.548,
-      "evidence": "box=bottle, segment=cup"
+      "target": "img_0190",
+      "score": 0.834,
+      "evidence": "box=cow, segment=horse"
     },
     {
       "type": "class_swap",
-      "target": "img_0029",
-      "score": 0.55,
-      "evidence": "box=couch, segment=chair"
-    },
-    {
-      "type": "class_swap",
-      "target": "img_0037",
-      "score": 0.633,
-      "evidence": "box=couch, segment=chair"
+      "target": "img_0215",
+      "score": 0.79,
+      "evidence": "box=laptop, segment=tv"
     },
     {
       "type": "class_swap",
       "target": "img_0065",
       "score": 0.764,
       "evidence": "box=cow, segment=horse"
-    },
-    {
-      "type": "class_swap",
-      "target": "img_0078",
-      "score": 0.552,
-      "evidence": "box=bed, segment=cat"
     },
     {
       "type": "class_swap",
@@ -44,39 +32,9 @@
     },
     {
       "type": "class_swap",
-      "target": "img_0108",
-      "score": 0.563,
-      "evidence": "box=laptop, segment=cat"
-    },
-    {
-      "type": "class_swap",
       "target": "img_0145",
       "score": 0.667,
       "evidence": "box=handbag, segment=backpack"
-    },
-    {
-      "type": "class_swap",
-      "target": "img_0161",
-      "score": 0.566,
-      "evidence": "box=, segment=car"
-    },
-    {
-      "type": "class_swap",
-      "target": "img_0190",
-      "score": 0.834,
-      "evidence": "box=cow, segment=horse"
-    },
-    {
-      "type": "class_swap",
-      "target": "img_0214",
-      "score": 0.538,
-      "evidence": "box=handbag, segment=backpack"
-    },
-    {
-      "type": "class_swap",
-      "target": "img_0215",
-      "score": 0.79,
-      "evidence": "box=laptop, segment=tv"
     },
     {
       "type": "instance_merge",
@@ -151,16 +109,112 @@
       "evidence": "segment scissors bao 2 box riêng biệt cùng lớp"
     },
     {
+      "type": "class_swap",
+      "target": "img_0037",
+      "score": 0.633,
+      "evidence": "box=couch, segment=chair"
+    },
+    {
+      "type": "class_swap",
+      "target": "img_0108",
+      "score": 0.563,
+      "evidence": "box=laptop, segment=cat"
+    },
+    {
+      "type": "class_swap",
+      "target": "img_0078",
+      "score": 0.552,
+      "evidence": "box=bed, segment=cat"
+    },
+    {
+      "type": "class_swap",
+      "target": "img_0029",
+      "score": 0.55,
+      "evidence": "box=couch, segment=chair"
+    },
+    {
+      "type": "class_swap",
+      "target": "img_0019",
+      "score": 0.548,
+      "evidence": "box=bottle, segment=cup"
+    },
+    {
+      "type": "class_swap",
+      "target": "img_0214",
+      "score": 0.538,
+      "evidence": "box=handbag, segment=backpack"
+    },
+    {
       "type": "missing_box",
-      "target": "img_0004",
-      "score": 0.1966,
-      "evidence": "segment person lớn không có box"
+      "target": "img_0118",
+      "score": 0.0988,
+      "evidence": "segment person lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
     },
     {
       "type": "missing_box",
       "target": "img_0034",
-      "score": 0.2794,
-      "evidence": "segment elephant lớn không có box"
+      "score": 0.0838,
+      "evidence": "segment elephant lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0248",
+      "score": 0.0759,
+      "evidence": "segment donut lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0004",
+      "score": 0.059,
+      "evidence": "segment person lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0095",
+      "score": 0.04,
+      "evidence": "segment person lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0059",
+      "score": 0.027,
+      "evidence": "segment book lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0090",
+      "score": 0.0264,
+      "evidence": "segment person lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0136",
+      "score": 0.0257,
+      "evidence": "segment person lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0149",
+      "score": 0.0196,
+      "evidence": "segment person lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0057",
+      "score": 0.0175,
+      "evidence": "segment book lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0044",
+      "score": 0.0151,
+      "evidence": "segment carrot lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0231",
+      "score": 0.0063,
+      "evidence": "segment cow lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
     },
     {
       "type": "missing_box",
@@ -170,105 +224,45 @@
     },
     {
       "type": "missing_box",
-      "target": "img_0044",
-      "score": 0.0504,
-      "evidence": "segment carrot lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0057",
-      "score": 0.0583,
-      "evidence": "segment book lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0059",
-      "score": 0.09,
-      "evidence": "segment book lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0079",
-      "score": 0.0121,
-      "evidence": "segment person lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0090",
-      "score": 0.0881,
-      "evidence": "segment person lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0095",
-      "score": 0.1332,
-      "evidence": "segment person lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0095",
-      "score": 0.0161,
-      "evidence": "segment chair lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0118",
-      "score": 0.3292,
-      "evidence": "segment person lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0136",
-      "score": 0.0856,
-      "evidence": "segment person lớn không có box"
-    },
-    {
-      "type": "missing_box",
       "target": "img_0137",
-      "score": 0.0167,
-      "evidence": "segment book lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0149",
-      "score": 0.0653,
-      "evidence": "segment person lớn không có box"
+      "score": 0.005,
+      "evidence": "segment book lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
     },
     {
       "type": "missing_box",
       "target": "img_0164",
-      "score": 0.0165,
-      "evidence": "segment car lớn không có box"
+      "score": 0.0049,
+      "evidence": "segment car lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0172",
+      "score": 0.0049,
+      "evidence": "segment dining table lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
+    },
+    {
+      "type": "missing_box",
+      "target": "img_0095",
+      "score": 0.0048,
+      "evidence": "segment chair lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
     },
     {
       "type": "missing_box",
       "target": "img_0168",
-      "score": 0.013,
-      "evidence": "segment chair lớn không có box"
+      "score": 0.0039,
+      "evidence": "segment chair lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
     },
     {
       "type": "missing_box",
       "target": "img_0172",
-      "score": 0.0127,
-      "evidence": "segment chair lớn không có box"
+      "score": 0.0038,
+      "evidence": "segment chair lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
     },
     {
       "type": "missing_box",
-      "target": "img_0172",
-      "score": 0.0162,
-      "evidence": "segment dining table lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0231",
-      "score": 0.0211,
-      "evidence": "segment cow lớn không có box"
-    },
-    {
-      "type": "missing_box",
-      "target": "img_0248",
-      "score": 0.253,
-      "evidence": "segment donut lớn không có box"
+      "target": "img_0079",
+      "score": 0.0036,
+      "evidence": "segment person lớn không có box [iscrowd=1: dễ là lệch tự nhiên]"
     }
   ]
 }
